@@ -85,7 +85,6 @@ Besides setting up Managed Configurations via Group Policy, it is also recommend
 Also recommended for Brave users to set up these flags:
 |Flags|Value|Description|
 |-----|-----|-----------|
-|chrome://flags/#search-in-settings|enable|adds a search bar for easily finding specific internal settings|
 |chrome://flags/#brave-origin|disable|disable the Brave Origin menu in settings|
 |chrome://flags/#brave-adblock-show-hidden-components|enable|Reveals adblock filter list components in `brave://adblock`|
 
