@@ -37,7 +37,7 @@ That's why as users, we can take advantage of the highest privileges of group po
   `adb shell dumpsys acccount`
 - And before starting MDM setup, the device doesn't have a second user (guest mode), not set up as a managed profile, and has not set up a private space.
 - In here will not explain how to provision the device as a `managed profile, work profile, profile owner, or device owner`. All documentation about setting up MDM is already on the [TestDPC](https://github.com/googlesamples/android-testdpc) and [OwnDroid](https://github.com/BinTianqi/OwnDroid) repo, if encounter any difficulties or issues when setting up MDM, please visit  https://deepwiki.com/BinTianqi/OwnDroid
-- Managed Configuration is not limited to browser applications such as Chrome, Brave and Edge only; it can be implemented for all applications that support Policy settings, but the focus here is on specific about policy settings of Google Chrome  Brave Browser and Edge Browser for Android.
+- Managed Configuration is not limited to browser applications such as Chrome, Brave and Edge only; it can be implemented for all applications that support Policy settings, but the focus here is on specific about policy settings of Google Chrome, Brave Browser and Edge Browser for Android.
 
 <br/><br/>
 # Remove Brave Android Browser Bloatware
@@ -177,6 +177,9 @@ for example changing Microsoft Edge languages to english - United States<br/>
 <br/><br/>
 # Disable Gemini Google Chrome Android and setup other settings
 
+Google chrome now have extension support for Android, the apk can download from https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=chrome+desktop
+for manage your installed extension can accessed from chrome://extensions
+
 **Google Chrome Android Browser Specific Policy Settings.**<br/>
 key name list and values setup for Managed Configuration for Google Chrome Android:
 |Name Description|Key Name|Policy Values|
@@ -204,6 +207,7 @@ key name list and values setup for Managed Configuration for Google Chrome Andro
 |Enable content sharing with Google AI Mode and Lens integrations|SearchContentSharingSettings|1|
 |Settings for 3rd party AI Mode integrations in the address bar and New Tab page search box.|ThirdPartyAiChatSettings|1|
 |Enable URL-keyed anonymized data collection|UrlKeyedAnonymizedDataCollectionEnabled|false||Allow collection of WebRTC event logs from Google services|WebRtcEventLogCollectionAllowed|false|
+|Allow collection of WebRTC event logs from Google services|WebRtcEventLogCollectionAllowed|false|
 
 official source and credit from the [Chrome Enterprise policy list](https://chromeenterprise.google/policies/).<br/>
 **Note:** If some Policy Key Names above are missing or can't be found, that Key Name may be already deprecated, or Google has changed their Policy Key Name.
