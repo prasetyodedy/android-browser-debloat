@@ -4,7 +4,8 @@
    - [Microsoft Edge](https://github.com/prasetyodedy/android-browser-debloat#disable-copilot-microsoft-edge-android-and-setup-other-settings)
    - [Google Chrome](https://github.com/prasetyodedy/android-browser-debloat#disable-gemini-google-chrome-android-and-setup-other-settings)
 
-<br/><br/>
+<br/>
+
 # How to remove Android Browser Bloatware?
 Users can utilize Mobile Device Management (MDM) or Policy Control Tools to disable and remove bloatware (unnecessary features) from Android browsers by provisioning the device as a `managed profile, work profile, profile owner, or device owner`.<br/> 
 
@@ -56,42 +57,25 @@ And add other policy configurations to increase Brave Browser privacy.<br/>
 Key name list and values for Managed Configuration in Brave Browser:
 |Name Description|Key Name|Policy Values|
 |----------------|--------|-------------|
-|Settings for Google's AI Mode integrations in the address bar and New Tab page search box.|AIModeSettings|1|
 |Enable AI Chat|BraveAIChatEnabled|false|
-|Configure Global Privacy Control|BraveGlobalPrivacyControlEnabled|true|
+|Configure Global Privacy Contro|BraveGlobalPrivacyControlEnabled|true|
 |Disable Brave News|BraveNewsDisabled|true|
-|Enable Privacy Preserving Product Analytics (P3A)|BraveP3AEnabled|false|
 |Enable Brave Playlist|BravePlaylistEnabled|false|
 |Disable Brave Rewards|BraveRewardsDisabled|true|
-|Enable Stats Usage Ping|BraveStatsPingEnabled|false|
 |Disable Brave Talk|BraveTalkDisabled|true|
 |Disable Brave VPN|BraveVPNDisabled|true|
 |Disable Brave Wallet|BraveWalletDisabled|true|
 |Enable Web Discovery|BraveWebDiscoveryEnabled|false|
+|Determine the availability of variations|ChromeVariations|1|
 |Brave cloud policy overrides Platform policy.|CloudPolicyOverridesPlatformPolicy|false|
-|Enable Touch to Search|ContextualSearchEnabled|false|
-|Control HTTPS upgrade behavior|DefaultBraveHttpsUpgradeSetting|2|
-|Default idle detection setting|DefaultIdleDetectionSetting|2|
-|Allow reporting of domain reliability related data|DomainReliabilityAllowed|false|
-|Specifies whether in-product Brave surveys are shown to users.|FeedbackSurveysEnabled|false|
-|Settings for Chrome Finds|FindsSettings|2|
-|Enforce Google SafeSearch|ForceGoogleSafeSearch|false|
-|Allows Gemini app integrations to directly act on web pages|GeminiActOnWebSettings|1|
-|Settings for Gemini integration|GeminiSettings|1|
-|Settings for GenAI local foundational model|GenAILocalFoundationalModelSettings|1|
-|Allow HTTPS-Only Mode to be enabled|HttpsOnlyMode|force_enabled|
-|Enable automatic HTTPS upgrades|HttpsUpgradesEnabled|true|
-|Enable reporting of usage and crash-related data|MetricsReportingEnabled|false|
-|Enable network prediction|NetworkPredictionOptions|0|
-|Enable Safe Browsing Extended Reporting|SafeBrowsingExtendedReportingEnabled|false|
-|Enable content sharing with Google AI Mode and Lens integrations|SearchContentSharingSettings|1|
-|Enable URL-keyed anonymized data collection|UrlKeyedAnonymizedDataCollectionEnabled|false|
-|Allow collection of WebRTC event logs from Google services|WebRtcEventLogCollectionAllowed|false|
+|Force Google SafeSearch|ForceGoogleSafeSearch|false|
+|Force minimum YouTube Restricted Mode|ForceYouTubeRestrict|0|
+|Control SafeSites adult content filtering.|SafeSitesFilterBehavior|0|
 <br/>
 
 official source and credit from the [Brave Group Policy](https://support.brave.app/hc/en-us/articles/360039248271-Group-Policy).<br/>
 **Note:** If some Policy Key Names above are missing or can't be found, that Key Name may be already deprecated, or Brave has changed their Policy Key Name.<br/>
-**Reminder** Brave claim on their published article "[What does brave remove from the Chromium engine?](https://support.brave.app/hc/en-us/articles/36223805247245-What-does-brave-remove-from-the-Chromium-engine)", some privacy/security related already disable by default and delete the code entirely, but in reality still appears in policy list. So it's better to configure it than not at all, we don't know if the code is actually removed or not.
+**Reminder** Brave claim on their published article "[What does brave remove from the Chromium engine?](https://support.brave.app/hc/en-us/articles/36223805247245-What-does-brave-remove-from-the-Chromium-engine)", some privacy/security related already disable by default and delete the code entirely, but in reality still appears in policy list. you can try configure like [Google Chrome](https://github.com/prasetyodedy/android-browser-debloat#disable-gemini-google-chrome-android-and-setup-other-settings) policy if you want.
 
 Besides setting up Managed Configurations via Group Policy, it is also recommended for users to configure the options below directly in the Brave Browser settings:
 - Settings >> Brave Shields & privacy >> Allow app links to open in apps outside of Brave (set to 'disable')
@@ -138,10 +122,8 @@ key name list and values setup for Managed Configuration for Microsoft Edge Brow
 |Enable Work Search suggestions in the address bar|AddressBarWorkSearchResultsEnabled|false|
 |Suggest similar pages when a webpage can't be found|AlternateErrorPagesEnabled|false|
 |Enable the Copilot new tab page|CopilotNewTabPageEnabled|false|
-|Default idle detection setting|DefaultIdleDetectionSetting|2|
 |Control the mode of DNS-over-HTTPS|DnsOverHttpsMode|secure|
 |Specify URI template of desired DNS-over-HTTPS resolver|DnsOverHttpsTemplates|https://cloudflare-dns.com/dns-query<br/>/ other dns resolver|
-|Allow download restrictions|DownloadRestrictions|0|
 |Enable Copilot|EdgeCopilotEnabled|false|
 |Disable data sharing usage data for personalization for iOS and Android|EdgeDisableShareUsageData|false|
 |Enforce Google SafeSearch|ForceGoogleSafeSearch|false|
@@ -149,12 +131,10 @@ key name list and values setup for Managed Configuration for Microsoft Edge Brow
 |Settings for GenAI local foundational model|GenAILocalFoundationalModelSettings|1|
 |Allow HTTPS-Only Mode to be enabled|HttpsOnlyMode|force_enabled|
 |Enable automatic HTTPS upgrades|HttpsUpgradesEnabled|true|
-|Enable network prediction|NetworkPredictionOptions|0|
 |Prevent bypassing Microsoft Defender SmartScreen prompts for sites|PreventSmartScreenPromptOverride|false|
 |Prevent bypassing of Microsoft Defender SmartScreen warnings about downloads|PreventSmartScreenPromptOverrideForFiles|false|
 |Prevent bypassing Edge Website Typo Protection prompts for sites|PreventTyposquattingPromptOverride|false|
 |Enable search suggestions|SearchSuggestEnabled|false|
-|Enable Microsoft Defender SmartScreen DNS requests|SmartScreenDnsRequestsEnabled|false|
 |Enable Microsoft Defender SmartScreen DNS requests|SmartScreenDnsRequestsEnabled|false|
 |Configure Microsoft Defender SmartScreen|SmartScreenEnabled|false|
 |Configure Microsoft Defender SmartScreen to block potentially unwanted apps|SmartScreenPuaEnabled|false|
@@ -203,44 +183,28 @@ key name list and values setup for Managed Configuration for Google Chrome Andro
 |Name Description|Key Name|Policy Values|
 |----------------|--------|-------------|
 |Settings for Google's AI Mode integrations in the address bar and New Tab page search box.|AIModeSettings|1|
-|Ads setting for sites with intrusive ads|AdsSettingForIntrusiveAdsSites|2|
-|Allow automatic sign-in to MicrosoftÂ® cloud identity providers on Android|AndroidEntraSsoEnabled|0|
-|Enable AutoFill for addresses|AutofillAddressEnabled|false|
-|Enable AutoFill for credit cards|AutofillCreditCardEnabled|false|
-|Settings for enhanced autofill|AutofillPredictionSettings|2|
+|Settings for generative AI features in Autofill|AutofillGenAiSettings|2|
 |Allow media autoplay|AutoplayAllowed|false|
 |Block third party cookies|BlockThirdPartyCookies|true|
-|Allow Chrome for Testing|ChromeForTestingAllowed|true|
 |Determine the availability of variations|ChromeVariations|1|
 |Google Chrome cloud policy overrides Platform policy.|CloudPolicyOverridesPlatformPolicy|false|
-|Default clipboard setting|DefaultClipboardSetting|2|
-|Default idle detection setting|DefaultIdleDetectionSetting|2|
-|Default pop-ups setting|DefaultPopupsSetting|2|
-|Controls the mode of DNS-over-HTTPS|DnsOverHttpsMode|automatic|
+|Controls the mode of DNS-over-HTTPS|DnsOverHttpsMode|secure|
 |Specify URI template of desired DNS-over-HTTPS resolver|DnsOverHttpsTemplates|https://cloudflare-dns.com/dns-query|
 |Allow reporting of domain reliability related data|DomainReliabilityAllowed|false|
-|Specifies whether in-product Google Chrome surveys are shown to users.|FeedbackSurveysEnabled|false|
+|Control the availability of developer mode on extensions page|ExtensionDeveloperModeSettings|0|
 |Settings for Chrome Finds|FindsSettings|2|
 |Force Google SafeSearch|ForceGoogleSafeSearch|false|
+|Force minimum YouTube Restricted Mode|ForceYouTubeRestrict|0|
 |Allows Gemini app integrations to directly act on web pages|GeminiActOnWebSettings|1|
 |Settings for Gemini integration|GeminiSettings|1|
+|Allows Gemini Spark to connect to Google Chrome and use auto browse via Gemini in Chrome|GeminiSparkSettings|1|
 |Settings for GenAI local foundational model|GenAILocalFoundationalModelSettings|1|
-|Use the Happy Eyeballs V3 algorithm|HappyEyeballsV3Enabled|true|
-|Allow HTTPS-Only Mode to be enabled|HttpsOnlyMode|force_enabled|
-|Enable automatic HTTPS upgrades|HttpsUpgradesEnabled|true|
 |Enable reporting of usage and crash-related data|MetricsReportingEnabled|false|
 |Show content suggestions on the New Tab page|NTPContentSuggestionsEnabled|false|
-|Allow websites to query for available payment methods.|PaymentMethodQueryEnabled|false|
-|Enable Safe Browsing Extended Reporting|SafeBrowsingExtendedReportingEnabled|false|
-|Safe Browsing Protection Level|SafeBrowsingProtectionLevel|1|
-|Allow Safe Browsing Proxied Real Time Checks|SafeBrowsingProxiedRealTimeChecksAllowed|false|
 |Control SafeSites adult content filtering.|SafeSitesFilterBehavior|0|
 |Enable content sharing with Google AI Mode and Lens integrations|SearchContentSharingSettings|1|
-|Enable search suggestions|SearchSuggestEnabled|false|
-|Enable the Shared Clipboard Feature|SharedClipboardEnabled|false|
-|Allow the shopping list feature to be enabled|ShoppingListEnabled|false|
-|Enable URL-keyed anonymized data collection|UrlKeyedAnonymizedDataCollectionEnabled|false|
-|Allow collection of WebRTC event logs from Google services|WebRtcEventLogCollectionAllowed|false|
+|Settings for 3rd party AI Mode integrations in the address bar and New Tab page search box.|ThirdPartyAiChatSettings|1|
+|Enable URL-keyed anonymized data collection|UrlKeyedAnonymizedDataCollectionEnabled|false||Allow collection of WebRTC event logs from Google services|WebRtcEventLogCollectionAllowed|false|
 
 official source and credit from the [Chrome Enterprise policy list](https://chromeenterprise.google/policies/).<br/>
 **Note:** If some Policy Key Names above are missing or can't be found, that Key Name may be already deprecated, or Google has changed their Policy Key Name.
