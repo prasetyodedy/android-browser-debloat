@@ -177,7 +177,7 @@ for example changing Microsoft Edge languages to english - United States<br/>
 <br/><br/>
 # Disable Gemini Google Chrome Android and setup other settings
 
-Google chrome now have extension support for Android, the apk can download from https://www.apkmirror.com/?post_type=app_release&searchtype=apk&s=chrome+desktop
+Google chrome now have extension support for Android, the apk can download from https://www.apkmirror.com/?s=chrome+desktop
 for manage your installed extension can accessed from chrome://extensions
 
 **Google Chrome Android Browser Specific Policy Settings.**<br/>
