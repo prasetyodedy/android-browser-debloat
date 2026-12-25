@@ -180,6 +180,10 @@ for example changing Microsoft Edge languages to english - United States<br/>
 Google chrome now have extension support for Android, the apk can download from https://www.apkmirror.com/?s=chrome+desktop
 for manage your installed extension can accessed from chrome://extensions
 
+for disable Google Lens image search, need disable Google Search (com.google.android.googlequicksearchbox) for can image search directly from Chrome Browser.
+here the ADB command
+`adb shell pm uninstall --user 0 com.google.android.googlequicksearchbox`
+
 **Google Chrome Android Browser Specific Policy Settings.**<br/>
 key name list and values setup for Managed Configuration for Google Chrome Android:
 |Name Description|Key Name|Policy Values|
